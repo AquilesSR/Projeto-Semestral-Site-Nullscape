@@ -628,7 +628,7 @@ footer p {
 /* ==========================================================================
    Quadradinhos
    ========================================================================== */
-   .quadradinhos {
+.quadradinhos {
     position: fixed;
     bottom: 0;
     left: 0;
@@ -649,7 +649,7 @@ footer p {
     width: 20px;
     height: 20px;
 
-    background: rgba(200, 0, 255, 0.731);
+    background: rgba(66, 0, 84, 0.731);
 
     animation: subir 5s linear infinite;
 }
@@ -728,7 +728,7 @@ GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL --
 /* ==========================================================================
    Botão
    ========================================================================== */
-.botao-ns {
+.botao {
     border: 1px solid var(--ouro);
     border-radius: 10px;
     padding: 10px 20px;
@@ -738,7 +738,7 @@ GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL --
     transition: 0.3s ease-in-out;
 }
 
-.botao-ns:hover {
+.botao:hover {
     transform: scale(1.1);
     background: var(--ouro);
     color: black;
