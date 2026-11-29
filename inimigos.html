@@ -41,48 +41,594 @@
             <div class="inicio inicio-inimigos">
                 <h1 class="titulo">Inimigos</h1>
                 <p class="subtitulo">Os inimigos do jogo são o principal desafio que os jogadores
-                    tem que enfrentar, sendo escolhidos a partir do primeiro nível, no segundo e a
-                    partir dai a cada dois níveis.</p>
+                    tem que enfrentar, sendo escolhidos a partir do primeiro nível, no segundo e então a cada dois níveis.</p>
             </div>
 
             <section class="inimigos">
-                <!-- MART -->
-                <section class="card" style="max-width: 320px">
-                    <div class="card-img-top">
-                        <img src="./IMG/Mart.png" class="card-img" alt="Mart">
-                    </div>
-                    <div class="card-body">
-                        <h4 class="card-title">Mart</h4>
-                        <hr class="hr-mart">
-                        <p class="card-text">A partir do primeiro nível, Mart pode ser selecionado.</p>
-                        <hr class="hr-mart">
-                        <div class="accordion">
-                            <details class="accordion-item" name="accordionExample">
-                            <summary class="accordion-header">
-                                Descrição
-                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
-                            </summary>
-                            <div class="accordion-body">
-                                Mart é uma esfera voadora feita de água, por mais que seu corpo aparenta ser mais gelatinoso.
-                                Ele também é conhecido pelo nome "Diabo d'Água"
-                            </div>
-                            </details>
-                            <details class="accordion-item" name="accordionExample">
-                            <summary class="accordion-header">
-                                Mecânica
-                                <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
-                            </summary>
-                            <div class="accordion-body">
-                                Mart irá lentamente se mover na direção do jogador mais próximo.
-                                Por mais que ele possa ser facilmente evitado, seu real perigo habita na sua habilidade
-                                de se mesclar com outros Marts, ficando cada vez maior e mais rápido.
-                                Há um limite para seu tamanho, mas que pode ser aumentado por eventos de progessão e maldições.
-                            </div>
-                            </details>
-                            </details>
+                <!-- Mart -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Mart.png" class="card-img" alt="Mart">
                         </div>
-                    </div>
-                </section>
+                        <div class="card-body">
+                            <h4 class="card-title">Mart</h4>
+                            <hr class="hr-mart">
+                            <p class="card-text">A partir do nível 1, Mart pode ser selecionado.</p>
+                            <hr class="hr-mart">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Mart é uma esfera voadora feita de água, por mais que seu corpo aparenta ser mais gelatinoso,
+                                    que usa uma fedora preta e pequenas galhadas de cervo.
+                                    Ele também é conhecido pelo nome "Diabo d'Água"
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Mart irá lentamente se mover na direção do jogador mais próximo,
+                                    o matando caso consiga alcançá-lo.
+                                    Por mais que possa ser facilmente evitado, seu real perigo habita em sua habilidade
+                                    de se mesclar com outros Marts, ficando cada vez maior e mais rápido.
+                                    Há um limite para seu tamanho, mas que pode ser aumentado por eventos de progessão e maldições.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Sino -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Bell.png" class="card-img" alt="Sino">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Sino</h4>
+                            <hr class="hr-sino">
+                            <p class="card-text">A partir do nível 1, o Sino pode ser selecionado.</p>
+                            <hr class="hr-sino">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Sino aparenta ser apenas um simples instrumento musical, mas que ao olhar com cuidado
+                                    se pode perceber uma criatura aprisionada. Parece desejar constantemente que alguém o toque.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Sino irá se teletransportar na frente de um jogador aleatório na tentativa de que seja tocado.
+                                    Caso consiga, o jogador será impulsionado para cima e um efeito atordoante será feito na tela
+                                    de todos na partida.
+                                    Por mais que ele seja aparentemente inofensivo, tocá-lo multiplas vezes fará com que o jogador
+                                    fique com o efeito <u>desafinado</u>, que faz com que o próximo toque ao sino seja fatal.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Springer -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Springer.png" class="card-img" alt="Springer">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Springer</h4>
+                            <hr class="hr-springer">
+                            <p class="card-text">A partir do nível 1, Springer pode ser selecionado.</p>
+                            <hr class="hr-springer">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Springer é uma peça de xadrez gigante feita de pedra.
+                                    É extremamente difícil dizer se ele possui ou não
+                                    uma consciência própria.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Springer irá saltar aleatóriamente pelo mapa,
+                                    criando um alerta onde irá cair e ondas de choque que empurram os jogadores
+                                    ao aterrisar, os matando caso sejam esmagados.
+                                    Também é possível pegar uma carona se o jogador estiver encima dele antes
+                                    de saltar novamente.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+                
+                <!-- ICBM -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/ICBM.png" class="card-img" alt="ICBM">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">ICBM</h4>
+                            <hr class="hr-icbm">
+                            <p class="card-text">A partir do nível 1, o ICBM pode ser selecionado.</p>
+                            <hr class="hr-icbm">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O ICBM, ou Míssil Balístico Intercontinental, tem uma aparência auto explicativa.
+                                    Pode ser considerado o inimigo cujo mais se destaca entre todos por não ter uma
+                                    estética que se assemelha a nada no jogo.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O ICBM marcará um jogador aleatório, criando uma área de perigo
+                                    que o seguirá por alguns segundos que logo irá parar e explodir
+                                    em uma área um pouco maior, matando qualquer um que atingir.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+                
+                <!-- Bebê -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Baby.png" class="card-img" alt="Bebê">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Bebê</h4>
+                            <hr class="hr-bebe">
+                            <p class="card-text">A partir do nível 1, o Bebê pode ser selecionado.</p>
+                            <hr class="hr-bebe">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Apesar de seu nome, o Bebê é na verdade uma caveira esverdeada
+                                    que veste um disfarçe de bebê roxo. Não se sabe o motivo.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Bebê tentará avançar rapidamente para o jogador mais próximo em pequenos intervalos,
+                                    dando um "dash". Uma linha vermelha partindo do Bebê até seu destino será criada para
+                                    alertar do trajeto.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Husk -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Husk.png" class="card-img" alt="Husk">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Husk</h4>
+                            <hr class="hr-husk">
+                            <p class="card-text">A partir do nível 1, Husk pode ser selecionado.</p>
+                            <hr class="hr-husk">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Husk tem a aparênica de uma pessoa comum mas completamente distorcida.
+                                    Cada Husk na partida possui animações diferentes.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Husk copiará perfeitamente os movimentos do jogador a uma certa distância,
+                                    o seguindo mas nunca aumentando nem diminuindo sua velocidade.
+                                    O jogador morrerá caso acidentalmente colida com ele.
+                                    Husk é um inimigo individual, ou seja, apenas você pode interajir com seu Husk
+                                    mesmo que todos o tenham.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Operador -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Operator.png" class="card-img" alt="Operador">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Operador</h4>
+                            <hr class="hr-operador-amarelo">
+                            <p class="card-text">A partir do nível 5, o Operador pode ser selecionado.</p>
+                            <hr class="hr-operador-vermelho">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Operador se assemelha a um sinal de tráfego com uma única luz
+                                    coberto por um pano cinza.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Ao aparecer na tela de um jogador, sua luz ficará amarela e um som de "tick"
+                                    tocará incessantemente. Nesse estado, o jogador deve parar de apertar
+                                    qualquer tecla por um breve momento para que o Operador mude sua luz para
+                                    verde e saia da tela do jogador. Se o jogador fizer isso mas ainda estiver
+                                    usando sua habilidade de classe o Operador não irá sair.
+                                    Caso demore demais, sua luz quebrará em vermelho e o jogador morrerá.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Carne -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Flesh.png" class="card-img" alt="Carne">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Carne</h4>
+                            <hr class="hr-carne">
+                            <p class="card-text">A partir do nível 5, a Carne pode ser selecionada.</p>
+                            <hr class="hr-carne">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    A Carne toma forma de uma mão coberta por sangue e restos de carne.
+                                    Apesar de poder se metamorfar em qualquer coisa, ela escolhe somente
+                                    essa forma em jogo.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    A Carne se moverá lentamente até o jogador mais próximo,
+                                    infectando qualquer objeto e jogador que encostar.
+                                    Quando uma plataforma/objeto é infectado, ela ficará laranja
+                                    e dará o efeito <u>carniça leve</u> a qualquer jogador que a
+                                    tocar, que o faz andar mais lento e infectar outros objetos que
+                                    encostar.
+                                    Se um jogador encostar diretamente na Carne, ele ganhará <u>carniça pesada</u>,
+                                    que o faz andar mais lento, desabilita o uso de habilidades de classe
+                                    e infecta outros objetos com o mesmo efeito ao toque, mas dessa vezes
+                                    ficando vermelhos.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Guardião -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Guardian.png" class="card-img" alt="Guardião">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Guardião</h4>
+                            <hr class="hr-guardiao">
+                            <p class="card-text">A partir do nível 8, o Guardião pode ser selecionado.</p>
+                            <hr class="hr-guardiao">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Guardião é uma caveira rosa com flores em sua cabeça.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Guardião se moverá rapidamente até um ponto perto do
+                                    jogador mais próximo e então irá atirar projeteis nele.
+                                    O Guardião não mata em contato, mas suas balas sim.
+                                    Seus projeteis possuem uma indicação de seu trajeto.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Telefragger -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Telefragger.png" class="card-img" alt="Telefragger">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Telefragger</h4>
+                            <hr class="hr-telefragger">
+                            <p class="card-text">A partir do nível 8, Telefragger pode ser selecionado.</p>
+                            <hr class="hr-telefragger">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Telefragger se assemelha a um palito cinza em formato de pessoa
+                                    com uma distorção ao seu redor.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Telefragger irá se teletransportar na frente de
+                                    um jogador aleatório na tentativa de o matar.
+                                    Essa ação é alertada por um barulho e o jogador piscando em branco.
+                                    Quanto maior for a velocidade do jogador mais longe ele se 
+                                    teletransportará.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Kolóna -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Kolóna.png" class="card-img" alt="Kolóna">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Kolóna</h4>
+                            <hr class="hr-kolona">
+                            <p class="card-text">A partir do nível 10, Kolóna pode ser selecionado.</p>
+                            <hr class="hr-kolona">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Kolóna se assemelha a um espírito de fogo em frente a um pilar
+                                    com uma guirlanda em seu redor.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Kolóna mostrará um número entre 5 a 12 e então irá contar de 1
+                                    até esse número. Ao chegar no número escolhido, o jogador
+                                    deve usar sua habilidade de classe, se não morrerá.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Voidbreaker -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Voidbreaker.png" class="card-img" alt="Voidbreaker">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Voidbreaker</h4>
+                            <hr class="hr-voidbreaker">
+                            <p class="card-text">A partir do nível 15, Voidbreaker pode ser selecionado.</p>
+                            <hr class="hr-voidbreaker">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Voidbreaker se assemelha a um cavaleiro carregando uma espada.
+                                    Por mais que seu nome indique, não há um inimigo que seja a
+                                    versão normal do Voidbreaker, pois na história do jogo um
+                                    Voidbreaker se forma quando uma pessoa (um jogador) se rende
+                                    ao void.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Voidbreaker flutuará em volta do jogador e lançará espadas
+                                    em sua direção.
+                                    As espadas flutuam ao redor do jogador antes de serem atiradas,
+                                    fazendo com que o jogador tenha que seguir em uma direção onde
+                                    elas não estejam apontando.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Cadence -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Cadence.png" class="card-img" alt="Cadence">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Cadence</h4>
+                            <hr class="hr-cadence">
+                            <p class="card-text">A partir do nível 15, Cadence pode ser selecionado.</p>
+                            <hr class="hr-cadence">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Cadence é um grande relógio com pequenas flores, que também aparenta
+                                    ter algo aprisionado dentro dele.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Cadence flutuará no mapa inofensivamente, criando instrumentos e
+                                    os espalhando. Sempre que houver 2 ou mais instrumentos não coletados,
+                                    cadence irá contar regressivamente, e ao chegar em zero ele começará a
+                                    caçar todos os jogadores em uma velocidade absurda.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Sigilo -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Sigil.png" class="card-img" alt="Sigilo">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Sigilo</h4>
+                            <hr class="hr-sigilo">
+                            <p class="card-text">A partir do nível 20, o Sigilo pode ser selecionado.</p>
+                            <hr class="hr-sigilo">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Sigilo é uma estrela que possui um olho em seu centro.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    O Sigilo marcará um jogador aleatório e então se moverá como o Guardião
+                                    até ele, e logo após irá atirar um laser
+                                    que seguirá o jogador.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Scrapmaw -->
+                    <section class="card" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Scrapmaw.png" class="card-img" alt="Scrapmaw">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title">Scrapmaw</h4>
+                            <hr class="hr-scrapmaw">
+                            <p class="card-text">A partir do nível 25, Scrapmaw pode ser selecionado.</p>
+                            <hr class="hr-scrapmaw">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Descrição
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Scrapmaw é uma criatura completamente metálica, tendo sua mandíbula
+                                    e corpo comprido como principais características. Seus sons se assemelham
+                                    a barulhos de trem.
+                                </div>
+                                </details>
+                                <details class="accordion-item" name="accordionExample">
+                                <summary class="accordion-header">
+                                    Mecânica
+                                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                </summary>
+                                <div class="accordion-body">
+                                    Scrapmaw ira marcar um lugar onde ele irá avançar e junto de sua aparição
+                                    criará lasers que seguem o jogador verticalmente, e que só irão atacar depois de
+                                    um determinado tempo.
+                                </div>
+                                </details>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
             </section>
         </main>
 

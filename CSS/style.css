@@ -37,6 +37,7 @@ hr {
   width: 70%;
   height: 0;
   border-bottom: 1px solid var(--ouro);
+  border-radius: 5px;
   text-align: center;
   display: flex;
   justify-self: center;
@@ -256,6 +257,16 @@ main {
     text-indent: 1.5em;
     text-align: center;
     letter-spacing: 2.5px;
+}
+
+.titulo, .subtitulo
+{
+    transition: 0.4s ease;
+}
+
+.titulo:hover, .subtitulo:hover
+{
+    transform: scale(1.05);
 }
 
 /* ==========================================================================
