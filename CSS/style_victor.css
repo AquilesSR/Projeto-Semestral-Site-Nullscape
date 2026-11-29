@@ -56,12 +56,18 @@
 .card-title
 {
     font-size: 40px;
+    font-family: "Kings", cursive;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.02em;
+
+    text-align: center;
 }
 
 .card-text
 {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-weight: 700;
+    font-family: "Castoro Titling", serif;
+    font-weight: 400;
     font-style: normal;
 }
 
