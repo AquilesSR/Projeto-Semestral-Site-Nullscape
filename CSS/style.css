@@ -93,6 +93,7 @@ nav {
     border-top: solid 1px white;
     background: black;
     position:static;
+    flex-wrap: wrap;
 }
 
 nav ul {
@@ -103,6 +104,7 @@ nav ul {
     padding: 0;
     list-style-type: none;
     letter-spacing: 5px;
+    flex-wrap: wrap;
 }
 
 nav li {
@@ -273,7 +275,7 @@ main {
    INICIO -- TODOS OS HTML
    ========================================================================== */
 #inicio-classes {
-    background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/classes\ juntas.webp") center / cover;
+    background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/fundo-patch3-img.jpg") center / cover;
 }
 #inicio-conquistas {
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/NullscapeBackground.jpg") center / cover;
@@ -287,6 +289,10 @@ main {
 #inicio-upgrades {
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/fundo-upgrades.jpg") center / cover;
 }
+
+#inicio-altares {
+    background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/altares-fundo.webp") center / cover;
+}
 /* ==========================================================================
    Barra Informativa Simples (main)
    ========================================================================== */
@@ -297,11 +303,13 @@ main {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    background: url(../IMG/fundo-azul-escuro-info-simples.webp) ;
+    align-items: center;
+    background: url(../IMG/fundo-azul-escuro-info-simples.webp);
     background-color: rgba(0,0,0,0.5) ;
     background-blend-mode: multiply;
     margin-left: 2% ;
     transition: ease-in-out 0.4s;
+    flex-wrap: wrap;
 }
 
 .barra-info:hover {
@@ -312,8 +320,11 @@ main {
 }
 
 .barra-info-partes {
+    display: flex;
     flex-direction: column;
-    margin: 10px;
+    margin: 0.5%;
+    flex-wrap: wrap;
+    align-items: center;
 }
 
 .numero-barra-info {
@@ -580,6 +591,40 @@ footer p {
     max-width: 200px;
 }
 
+@media (max-width: 500px) {
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+
+        padding: 40px 25px;
+        gap: 35px;
+    }
+
+    footer ul {
+        width: 100%;
+        flex: none;
+    }
+
+    footer h3 {
+        margin-bottom: 15px;
+    }
+
+    footer p {
+        max-width: 100%;
+    }
+
+    .redes-sociais {
+        justify-content: center;
+    }
+
+    footer li {
+        margin-bottom: 10px;
+    }
+}
+
 /* ==========================================================================
    Quadradinhos
    ========================================================================== */
@@ -838,4 +883,467 @@ Patch versões
     font-weight: 400;
     font-style: normal;
     color: white;
+}
+
+/* ==========================================================
+   RESPONSIVIDADE GERAL DO SITE
+   ========================================================== */
+/* ==========================================================
+   TABLET
+   ========================================================== */
+
+@media (max-width: 900px) {
+
+    #null {
+        font-size: 40px;
+    }
+
+    #scape {
+        font-size: 18px;
+    }
+
+    .image_icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    nav li {
+        margin: 7px;
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .titulo {
+        font-size: clamp(3rem, 9vw, 5rem); /*O rem se adapta ao tamanho da página então se o tamanho de fonte base do site mudar a letra vai acompanhar*/
+        /*vw é uma porcentagem da largura da tela, em 9vw é 9% da tela*/
+        text-align: center;
+    }
+
+    .subtitulo {
+        /*O rem é mt dificil de usar*/
+        font-size: 18px;
+        padding: 0 15px;
+    }
+
+    .barra-info {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .texto-barra-info {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .square1 {
+        width: 55%;
+    }
+
+    .square2 {
+        width: 35%;
+    }
+
+    .square3 {
+        width: 90%;
+    }
+
+    .square4 {
+        width: 35%;
+    }
+
+    .square5 {
+        width: 55%;
+    }
+
+    .intro-nullscape-texto {
+        font-size: 17px;
+    }
+
+    .last-update {
+        width: 90%;
+        height: 70vh;
+    }
+
+    .menu-especifico {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-item h3 {
+        font-size: 25px;
+    }
+
+     .patchs {
+        width: 100%;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    .patch {
+        width: 90%;
+    }
+
+    .patch0 {
+        flex-wrap: wrap;
+    }
+
+    .patch1, .patch2 {
+        width: 90%;
+        flex-wrap: wrap;
+    }
+
+    .patch3 {
+        width: 90%;
+        flex-wrap: wrap;
+    }
+
+    .patch301 {
+        width: 90%;
+    }
+
+    .patch31 {
+        width: 90%;
+    }
+
+    .img-patch {
+        width: 30%;
+    }
+
+    .img-patch-2 {
+        width: 48%;
+    }
+
+    .img-patch-3 {
+        width: 48%;
+    }
+
+    .patch-texto {
+        font-size: 16px;
+    }
+}
+
+
+/* ==========================================================
+   CELULAR
+   ========================================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+        gap: 15px;
+    }
+
+    header {
+        width: 100%;
+    }
+
+    .logo {
+        width: 100%;
+        align-items: center;
+    }
+
+    .image_icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    #null {
+        font-size: 32px;
+    }
+
+    #scape {
+        font-size: 15px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        gap: 0;
+    }
+
+    nav li {
+        margin: 5px;
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    nav li:hover {
+        transform: none;
+    }
+
+    .titulo {
+        width: 90%;
+        /*No clamp é mais comum usar um modelo com (rem, vw, rem)*/
+        /*O clamp funciona assim: tamanho mínimo, tamanho ideal e um tamanho máximo*/
+        font-size: clamp(2.5rem, 15vw, 4rem);
+        text-align: center;
+    }
+
+    .subtitulo {
+        width: 90%;
+        font-size: 15px;
+        letter-spacing: 1.5px;
+        text-indent: 0;
+    }
+
+    .inicio {
+        width: 90%;
+        margin: 5px;
+        padding: 15px;
+        box-sizing: border-box; /*O border box faz o width incluir tudo, então se a width é 90%, nem o padding nem o margin nem nada influencia isso, é como se tudo ja tivesse incluido*/
+    }
+
+    .inicio:hover {
+        transform: none;
+    }
+
+    .barra-info {
+        width: 90%;
+        margin: 5px auto;
+        padding: 15px 10px;
+        box-sizing: border-box;
+
+        flex-direction: column;
+    }
+
+    .barra-info-partes {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .numero-barra-info {
+        font-size: 25px;
+    }
+
+    .texto-barra-info {
+        font-size: 12px;
+        letter-spacing: 2px;
+        text-align: center;
+    }
+
+    .barra-info:hover {
+        transform: none;
+    }
+
+    .intro-nullscape {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .square1, .square2, .square3, .square4, .square5 {
+        width: 90%;
+        margin: 5px 0;
+        box-sizing: border-box;
+        padding: 15px;
+        min-height: auto;
+    }
+
+    .intro-nullscape-texto {
+        font-size: 15px;
+        line-height: 1.5;
+        text-align: justify;
+        text-indent: 0;
+    }
+
+    .intro-nullscape-titulo {
+        font-size: 22px;
+        text-align: center;
+        letter-spacing: 3px;
+    }
+
+    .mart-img {
+        width: 80%;
+        height: auto;
+    }
+
+    .mart-img:hover {
+        transform: none;
+    }
+
+    .square1:hover, .square2:hover, .square3:hover, .square4:hover, .square5:hover {
+        transform: none;
+    }
+
+    .last-update {
+        width: 90%;
+        height: 60vh;
+        min-height: 350px;
+        background-size: cover;
+        box-sizing: border-box;
+    }
+
+    .last-update:hover {
+        transform: none;
+    }
+
+    .last-update-texto {
+        width: 100%;
+        padding: 20px 15px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .menu-especifico {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .menu-item {
+        min-height: 180px;
+        padding: 15px;
+    }
+
+    .menu-item h3 {
+        font-size: 24px;
+    }
+
+    .menu-item p {
+        font-size: 12px;
+    }
+
+    .menu-item:hover {
+        transform: none;
+    }
+
+    .quadradinhos {
+        height: 300px;
+    }
+
+    .patchs {
+        width: 100%;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    .patch {
+        width: 95%;
+        margin: 1%;
+    }
+
+    .patch0, .patch1, .patch2, .patch3 {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .patch301, .patch31 {
+        width: 95%;
+    }
+
+    .img-patch, .img-patch-2, .img-patch-3 {
+        width: 90%;
+        margin: 2% 0;
+    }
+
+    .patch-titulo {
+        font-size: 25px;
+    }
+
+    .patch-texto {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+}
+
+
+/* ==========================================================
+   CELULAR PEQUENO
+   ========================================================== */
+
+@media (max-width: 400px) {
+
+    .image_icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    #null {
+        font-size: 27px;
+    }
+
+    #scape {
+        font-size: 13px;
+    }
+
+    nav li {
+        margin: 4px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .titulo {
+        font-size: 2.5rem;
+    }
+
+    .subtitulo {
+        font-size: 13px;
+    }
+
+    .numero-barra-info {
+        font-size: 22px;
+    }
+
+    .texto-barra-info {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .intro-nullscape-texto {
+        font-size: 14px;
+    }
+
+    .intro-nullscape-titulo {
+        font-size: 19px;
+    }
+
+    .last-update {
+        height: 50vh;
+        min-height: 300px;
+    }
+
+    .menu-item {
+        min-height: 150px;
+    }
+
+    .menu-item h3 {
+        font-size: 21px;
+    }
+
+    .patch {
+        width: 98%;
+    }
+
+    .patch301, .patch31 {
+        width: 98%;
+    }
+
+    .img-patch, .img-patch-2, .img-patch-3 {
+        width: 95%;
+    }
+
+    .patch-titulo {
+        font-size: 21px;
+    }
+
+    .patch-texto {
+        font-size: 13px;
+    }
 }
