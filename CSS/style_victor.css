@@ -9,7 +9,7 @@
 /* ==========================================================================
    CONTEÚDO PRINCIPAL (main)
    ========================================================================== */
-.inicio-inimigos {
+.inicio-inimigos, .inicio-inimigos-void, .inicio-inimigos-chefes {
     border: solid 1px var(--borda);
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/voidbound_squad.png") center / cover;
     width: 90%;
@@ -20,6 +20,17 @@
     border-radius: 10px;
     margin: 10px;
     transition: ease-in-out 1s;
+}
+
+.inicio-inimigos-void
+{
+    background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/teory-there-is-something-that-cares-about-us-in-the-void-v0-lbuqlrv5456h1\ -\ Cópia.webp") center / cover;
+}
+
+.inicio-inimigos-chefes
+{
+    background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/the_celestial.jpg") center / cover;
+
 }
 
 .inimigos
@@ -100,6 +111,17 @@
 .card:hover, .card-img:hover
 {
     transform: scale(1.1);
+}
+
+.celestial:hover
+{
+    transform: scale(1.3);
+}
+
+.card:hover
+{
+    z-index: 1;
+    box-shadow: 0 8px 28px rgba(80, 3, 136, 0.35);
 }
 
 .card-title:hover, .card-text:hover, .accordion:hover
@@ -198,4 +220,32 @@
 .hr-scrapmaw
 {
     border-bottom: 3px solid #d11c1c;
+}
+
+.hr-celestial
+{
+    border-bottom: 3px solid #d624c7;
+
+}
+
+.hr-void
+{
+    border-bottom: 3px solid #2c024e;
+}
+
+/* ==========================================================================
+   VIDEO (cards)
+   ========================================================================== */
+.demonstracao
+{
+    transition: 0.4s ease;
+
+    border: solid 3px var(--borda);
+    border-radius: 10px;
+}
+
+.demonstracao:hover
+{
+    transform: scale(1.6);
+    box-shadow: 0 8px 28px rgba(180, 85, 255, .35);
 }
