@@ -35,7 +35,7 @@
 
 main
 {
-    overflow-x: hidden;
+    overflow: hidden;
 }
 
 .inimigos
@@ -57,6 +57,7 @@ main
 
     gap: 10px;
     padding: 15px;
+    margin: 30px;
 
     -webkit-overflow-scrolling: touch;
     /* scroll-snap-type: x mandatory; */
@@ -66,7 +67,7 @@ main
 
 .inimigos:hover
 {
-    transform: scale(1.1);
+    transform: scale(1.05);
     border-color: var(--rosa);
     box-shadow: 0 8px 28px rgba(80, 3, 136, 0.35);
 }
@@ -110,7 +111,7 @@ main
 
 .card-title
 {
-    font-size: 30px;
+    font-size: 40px;
     font-family: "Kings", cursive;
     font-weight: 600;
     line-height: 1;
@@ -123,7 +124,7 @@ main
 {
     font-family: "Castoro Titling", serif;
     font-weight: 400;
-    font-size: 15px;
+    font-size: 20px;
     font-style: normal;
 }
 
