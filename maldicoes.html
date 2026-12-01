@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
     <head>
         <meta charset="UTF-8">
@@ -40,7 +41,527 @@
         <main>
             <div class="inicio" id="inicio-maldicoes">
                 <h1 class="titulo">Maldições</h1>
-                <p class="subtitulo">Além de inimigos o jogo possui modificações que o jogador tem que escolher a cada nivel, essas modificações por serem em geral ruins, são chamadas de maldições </p>
+                <p class="subtitulo">Livros que guardam um poder tão grande que podem alterar a própria realidade,
+                                     mudando a forma com que inimigos e mecânicas funcionam.</p>
+            </div>
+
+            <div class="juncao">
+                <div class="maldicoes-tipo">
+                    Maldicoes Globais
+                </div>
+                <section class="maldicoes">
+                <!-- Gravidade Baixa -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/LowerGravity.png" class="card-img" alt="Gravidade Baixa">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Gravidade Baixa</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 1, Gravidade Baixa pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        A gravidade da run será reduzida em 14%. Gravidade Alta não poderá ser escolhida
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Gravidade Alta -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/HigherGravity.png" class="card-img" alt="Gravidade Alta">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Gravidade Alta</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 1, Gravidade Alta pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        A gravidade da run será aumentada em 20%. Gravidade Baixa não poderá ser escolhida
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Presentes Espalhados -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/ScatteredGifts.png" class="card-img" alt="Presentes Espalhados">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Presentes Espalhados</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 1, Presentes Espalhados pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Todos os presentes agora estão bagunçados,
+                                        ficando levemente pros lados em direções aleatórias.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Jump Pads Enfraquecidos -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/WeakerJumpPads.png" class="card-img" alt="Jump Pads Enfraquecidos">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Jump Pads Enfraquecidos</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 1, Jump Pads Enfraquecidos pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Jump Pads e Grapple Points agora dão um impulso muito mais fraco.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Spawn Aleatório -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/RandomSpawn.png" class="card-img" alt="Spawn Aleatório">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Spawn Aleatório</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 5, Spawn Aleatório pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Todos os jogadores spawnarão em lugares aleatórios ao invés do centro.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Minas Maiores -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/BiggerTripmines.png" class="card-img" alt="Minas Maiores">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Minas Maiores</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 5, Minas Maiores pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Aumenta o tamanho das minas em 30%.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Mais Minas -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/MoreTripmines.png" class="card-img" alt="Mais Minas">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Mais Minas</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 5, Mais Minas pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Duplica a quantidade de minas.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Apostador Nato -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/HighRoller.png" class="card-img" alt="Apostador Nato">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Apostador Nato</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 5, Apostador Nato pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Fortifica os resultados do Altar da Chance. Probabilidades Modificadas não poderá
+                                        ser escolhida.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Probabilidades Modificadas -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/TweakedOdds.png" class="card-img" alt="Probabilidades Modificadas">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Probabilidades Modificadas</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 5, Probabilidades Modificadas pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        O Altar da Chance dará tanto resultados ruins quanto bons. Apostador Nato não poderá
+                                        ser escolhida.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Anel da Tentação -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/SavoryRing.png" class="card-img" alt="Anel da Tentação">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Anel da Tentação</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 8, Anel da Tentação pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        +0.15x de ganho econômico e mais +0.05 a cada 5 níveis desde que
+                                        foi escolhido. Sempre que o colapso começar, inimigos temporários aparecerão.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- LARP 2 -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/LARP2.png" class="card-img" alt="LAP 2">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">LAP 2</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 8, LAP 2 pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        +0.25x de ganho econômico e o colapso quebra as plataformais mais lentamente.
+                                        O feixe agora precisa de pelo menos 40% dos presentes dourados para abrir.
+                                        Presentes Fragilizados não poderá ser escolhido.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Presentes Fragilizados -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/FragileGifts.png" class="card-img" alt="Presentes Fragilizados">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Presentes Fragilizados</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 8, Presentes Fragilizados pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        +0.75x de ganho econômico. O colapso quebra as plataformais mais rápido.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Nada -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/Nothing_.png" class="card-img" alt="Nada">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Nada</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 8, Nada pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        15% de desconto nas lojas e sem nenhuma pegadinha!
+                                        Alegadamente faz algo durante os níveis... Talvez inimigos temporários?
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Jackpot -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/Jackpot.png" class="card-img" alt="Jackpot">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Jackpot</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 10 e quando Apostador Nato
+                                ou Probabilidades Modificadas foram escolhidas, Jackpot pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        No início de cada nível, um altar da chance é ativo.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Explosões Atordoantes -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/ConcussiveBlast.png" class="card-img" alt="Explosões Atordoantes">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Explosões Atordoantes</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 10, Explosões Atordoantes pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        As explosões das minas do mar agora <u>Atordoam</u> e <u>Desafinam</u> jogadores.
+                                        Estar <u>Desafinado</u> faz com que a explosão que empurra seja letal.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Barotrauma -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/Barotrauma.png" class="card-img" alt="Barotrauma">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Barotrauma</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 15, Barotrauma pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Aumenta em 20% o tamanho das minas do mar e melhora seu empurro.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Campo Minado -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/Minefield.png" class="card-img" alt="Campo Minado">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Campo Minado</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 15, Campo Minado pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Aumenta em 50% a quantidade de minas do mar.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Corra -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/Run.png" class="card-img" alt="Corra">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Corra</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 15, Corra pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        Minas do mar te perseguem ao ativá-las.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Implosões Voláteis -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/VolatileImplosions.png" class="card-img" alt="Implosões Voláteis">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Implosões Voláteis</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 15 e quando Implosões do Void
+                                foi escolhida, Implosões Voláteis pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        50% mais de implosões e elas implodem mais rápido.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                <!-- Feixe Falso -->
+                    <section class="card card-maldicoes" style="max-width: 320px">
+                        <div class="card-img-top">
+                            <img src="./IMG/Maldições/BeaconMirage.png" class="card-img" alt="Feixe Falso">
+                        </div>
+                        <div class="card-body">
+                            <h4 class="card-title card-title-maldicoes">Feixe Falso</h4>
+                            <hr class="hr-maldicoes">
+                            <p class="card-text card-text-maldicoes">A partir do nível 15 e quando Implosões do Void
+                                foi escolhida, Feixe Falso pode ser
+                                selecionada.</p>
+                            <hr class="hr-maldicoes">
+                            <div class="accordion">
+                                <details class="accordion-item" name="accordionExample">
+                                    <summary class="accordion-header accordion-header-maldicoes">
+                                        Mecânica
+                                        <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                                    </summary>
+                                    <div class="accordion-body accordion-body-maldicoes">
+                                        O feixe aparece em uma posição aleatória, invocando vários outros falsos que
+                                        se tocados infligem <u>Alucinação</u>.
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+                </section>
             </div>
         </main>
 
