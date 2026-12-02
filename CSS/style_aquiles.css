@@ -17,3 +17,7 @@
   --roxo: #b455ff; --rosa: #ff4fd8; --ouro: #ffc61c; --azul: #6fd3ff;
   --fundo: #06030e; --painel: #170c2a; --borda: #3b2166;
 }
+
+nav li {
+   font-size: 15px;
+}
