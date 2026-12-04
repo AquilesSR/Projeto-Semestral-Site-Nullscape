@@ -1,6 +1,4 @@
-/* ==========================================================================
-   FONTES
-   ========================================================================== */
+/* FONTES */
 @import url('https://fonts.googleapis.com/css2?family=Changa+One&family=Kings&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Smooch+Sans:wght@100..900&display=swap');
@@ -8,16 +6,13 @@
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Castoro+Titling&family=Playwrite+AU+SA+Guides&family=Smooch+Sans:wght@100..900&display=swap'); 
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Castoro+Titling&family=Orbitron:wght@400..900&family=Playwrite+AU+SA+Guides&family=Smooch+Sans:wght@100..900&display=swap');
 
-/* ==========================================================================
-   VARIÁVEIS
-   ========================================================================== */
+/* VARIÁVEIS */
 :root {
   --roxo: #b455ff; --rosa: #ff4fd8; --ouro: #ffc61c; --azul: #6fd3ff;
   --fundo: #06030e; --painel: #170c2a; --borda: #3b2166;
 }
-/* ==========================================================================
-   BASE
-   ========================================================================== */
+
+/* BASE */
 * {
     margin: 0;
     padding: 0;
@@ -45,9 +40,7 @@ hr {
 }
 
 
-/* ==========================================================================
-   CABEÇALHO (logo)
-   ========================================================================== */
+/* CABEÇALHO (logo) */
 header {
     display: flex;
     flex-direction: column;
@@ -79,14 +72,12 @@ header {
 }
 
 #null:hover {
-    font-size: 60px;
-    transition: 0.3s ease-in-out;
+    filter: invert(25%);
+    transition: 0.2s ease-in-out;
 }
 
 
-/* ==========================================================================
-   MENU DE NAVEGAÇÃO
-   ========================================================================== */
+/* MENU DE NAVEGAÇÃO */
 nav {
     display: flex;
     justify-content: center;
@@ -120,12 +111,11 @@ nav li {
 nav li:hover {
     transform: scale(1.2);
     transition: 0.3s ease-in-out;
+    filter: invert(25%);
 }
 
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (main)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL (main) */
 main {
     display: flex;
     flex-wrap: wrap;
@@ -147,9 +137,8 @@ main {
     letter-spacing: 0.02em;
     text-shadow: 0 0 28px rgba(255, 79, 216, 0.4);
 }
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (all)
-   ========================================================================== */
+
+/* CONTEÚDO PRINCIPAL (all) */
 .explicacao {
     display: flex;
     flex-direction: row;
@@ -164,9 +153,7 @@ main {
     justify-content: center;
 }
 
-/* ==========================================================================
-   Card (main)
-   ========================================================================== */
+/* Card (main) */
 
 /* .card-text {
     font-size: 25px;
@@ -207,9 +194,7 @@ main {
     border-radius: 100px 100px 0 0;
 } */
 
-/* ==========================================================================
-   Titulo (main)
-   ========================================================================== */
+/* Titulo (main) */
 .titulo {
     font-family: "Kings", cursive;
     font-weight: 400;
@@ -227,9 +212,8 @@ main {
     background: var(--ns-tabuleiro) 0 0 / 24px 24px;
     mask-image: linear-gradient(to right, #000 30%, transparent);
 }
-/* ==========================================================================
-   Inicio (main)
-   ========================================================================== */
+
+/* Inicio (main) */
 .inicio {
     border: solid 1px var(--borda);
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/nullscape-video-fundo2.png") center / cover;
@@ -245,7 +229,7 @@ main {
 
 .inicio:hover {
     transition: ease-in-out 0.4s;
-    transform: scale(1.1);
+    transform: scale(1.05);
     border-color: var(--rosa); 
     box-shadow: 0 8px 28px rgba(180, 85, 255, .35);
 }
@@ -256,7 +240,7 @@ main {
     font-family:  "Kings", cursive;
     font-weight: 400;
     font-style: normal;
-    text-indent: 1.5em;
+    /* text-indent: 1.5em; */
     text-align: center;
     letter-spacing: 2.5px;
 }
@@ -271,9 +255,12 @@ main {
     transform: scale(1.05);
 }
 
-/* ==========================================================================
-   INICIO -- TODOS OS HTML
-   ========================================================================== */
+.subtitulo:hover
+{
+    backdrop-filter: blur(2px);
+}
+
+/* INICIO -- TODOS OS HTML */
 #inicio-classes {
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/fundo-patch3-img.jpg") center / cover;
 }
@@ -293,9 +280,8 @@ main {
 #inicio-altares {
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/altares-fundo.webp") center / cover;
 }
-/* ==========================================================================
-   Barra Informativa Simples (main)
-   ========================================================================== */
+
+/* Barra Informativa Simples (main) */
 .barra-info {
     border-radius: 20px;
 
@@ -341,9 +327,7 @@ main {
     letter-spacing: 5px;
 }
 
-/* ==========================================================================
-   Introdução simples do jogo (main)
-   ========================================================================== */
+/* Introdução simples do jogo (main) */
 .intro-nullscape {
     display: flex;
     justify-content: center;
@@ -432,6 +416,7 @@ main {
 .intro-nullscape-texto:hover, .intro-nullscape-titulo:hover
 {
     transform: scale(1.05);
+    backdrop-filter: blur(2px);
 }
 
 .intro-nullscape-titulo {
@@ -474,9 +459,7 @@ main {
     transform: scale(1.2);
 }
 
-/* ==========================================================================
-   Last Update (main)
-   ========================================================================== */
+/* Last Update (main) */
 .last-update {
     width: 90%;
     height: 100vh;
@@ -510,9 +493,7 @@ main {
     background: linear-gradient(transparent, rgba(6, 3, 14, .92));
 }
 
-/* ==========================================================================
-    Menu de baixo (main)
-   ========================================================================== */
+/* Menu de baixo (main) */
 .menu-especifico {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -550,9 +531,8 @@ main {
     font-family: "Orbitron", sans-serif;
     font-size: 14px;
 }
-/* ==========================================================================
-   Footer
-   ========================================================================== */
+
+/* Footer */
 footer {
     background: url("../IMG/footer.webp") repeat center;
     background-color: rgba(0,0,0,0.80) ;
@@ -626,9 +606,7 @@ footer p {
     }
 }
 
-/* ==========================================================================
-   Quadradinhos
-   ========================================================================== */
+/* Quadradinhos */
 .quadradinhos {
     position: fixed;
     bottom: 0;
@@ -719,16 +697,9 @@ footer p {
     }
 }
 
-/* ==========================================================================
-GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL --
-========================================================================== */
-/* ==========================================================================
-GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL --
-========================================================================== */
+/* GERAL */
 
-/* ==========================================================================
-   Botão
-   ========================================================================== */
+/* Botão */
 .botao {
     border: 1px solid var(--ouro);
     border-radius: 10px;
@@ -745,16 +716,9 @@ GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL -- GERAL --
     color: black;
 }
 
-/* ==========================================================================
-   VERSOES -- VERSOES -- VERSOES -- VERSOES -- VERSOES -- VERSOES --
-   ========================================================================== */
-   /* ==========================================================================
-   VERSOES -- VERSOES -- VERSOES -- VERSOES -- VERSOES -- VERSOES --
-   ========================================================================== */
+/* VERSOES */
 
-/* ==========================================================================
-Patch versões
-========================================================================== */
+/* Patch versões */
 .patchs {
     display: flex;
     flex-direction: column;
@@ -852,9 +816,7 @@ Patch versões
     scale: 1.1;
 }
 
-/* ==========================================================================
-   Intro versões
-   ========================================================================== */
+/* Intro versões */
 .barra-info-versao {
     justify-content: center;
     background: url(../IMG/fundo\ alpha.jpg);
@@ -886,12 +848,8 @@ Patch versões
     color: white;
 }
 
-/* ==========================================================
-   RESPONSIVIDADE GERAL DO SITE
-   ========================================================== */
-/* ==========================================================
-   TABLET
-   ========================================================== */
+/* RESPONSIVIDADE GERAL DO SITE */
+/* TABLET */
 
 @media (max-width: 900px) {
 
@@ -1028,9 +986,7 @@ Patch versões
 }
 
 
-/* ==========================================================
-   CELULAR
-   ========================================================== */
+/* CELULAR */
 
 @media (max-width: 600px) {
 
@@ -1265,9 +1221,7 @@ Patch versões
 }
 
 
-/* ==========================================================
-   CELULAR PEQUENO
-   ========================================================== */
+/* CELULAR PEQUENO */
 
 @media (max-width: 400px) {
 

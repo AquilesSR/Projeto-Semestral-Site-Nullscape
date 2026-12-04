@@ -1,14 +1,10 @@
-/* ==========================================================================
-   VARIÁVEIS
-   ========================================================================== */
+/* VARIÁVEIS */
    :root {
     --roxo: #b455ff; --rosa: #ff4fd8; --ouro: #ffc61c; --azul: #6fd3ff;
     --fundo: #06030e; --painel: #170c2a; --borda: #3b2166;
   }
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (main)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL (main) */
 .inicio-inimigos, .inicio-inimigos-void, .inicio-inimigos-chefes {
     border: solid 1px var(--borda);
     background: linear-gradient(rgba(6, 3, 14, .55), rgba(6, 3, 14, .92)), url("../IMG/voidbound_squad.png") center / cover;
@@ -35,7 +31,7 @@
 
 main
 {
-    overflow: hidden;
+    overflow-x: hidden;
 }
 
 .inimigos, .maldicoes
@@ -43,6 +39,7 @@ main
     position: relative;
 
     width: 90%;
+    height: 600px;
 
     background: var(--fundo);
 
@@ -50,10 +47,10 @@ main
     border-radius: 10px;
 
     display: flex;
-    overflow-x: auto;
-    overflow-y: visible;
+    flex-wrap: wrap;
+    overflow-y: auto;
     align-items: flex-start;
-    justify-content: flex-start;
+    justify-content: center;
 
     gap: 10px;
     padding: 15px;
@@ -63,6 +60,15 @@ main
     /* scroll-snap-type: x mandatory; */
 
     transition: 0.4s ease;
+}
+
+.maldicoes
+{
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: visible;
+    justify-content: flex-start;
+    height: auto;
 }
 
 .inimigos:hover, .maldicoes:hover
@@ -83,12 +89,11 @@ main
     justify-content: flex-start;
 }
 
-/* ==========================================================================
-   CARDS (main)
-   ========================================================================== */
+/* CARDS (main) */
 .card 
 {
     position: relative;
+    overflow: visible;
 
     width: 250px;
 
@@ -114,15 +119,31 @@ main
     box-shadow: 0 8px 28px rgba(80, 3, 136, 0.35);
 }
 
+.card-maldicoes-maiores:hover
+{
+    border-color: #d38d0c; 
+    box-shadow: 0 8px 28px rgba(255, 212, 96, 0.35);
+}
+
 .card-img-top
 {
     background-color: #ff4fd880;
+}
+
+.card-img-top-maldicoes-maiores
+{
+    background-color: #fcc61680;
 }
 
 .card-body
 {
     background-color: #b455ff80;
     padding: 10px;
+}
+
+.card-body-maldicoes-maiores
+{
+    background-color: #eb8f1780;
 }
 
 .card-title
@@ -154,6 +175,17 @@ main
     font-size: 15px;
 }
 
+.accordion
+{
+    overflow: visible;
+}
+
+.accordion-item
+{
+    overflow: visible !important;
+    overflow-y: visible !important;
+}
+
 .accordion-header
 {
     font-size: 20px;
@@ -162,12 +194,14 @@ main
 
 .accordion-header-maldicoes
 {
-    font-size: 15;
+    font-size: 18px;
 }
 
 .accordion-body
 {
     position: relative;
+    overflow: visible !important;
+    overflow-y: visible !important;
     background-color: var(--fundo);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 700;
@@ -213,9 +247,23 @@ main
     border-radius: 10px;
 }
 
+.card-title-maldicoes-maiores, .card-text-maldicoes-maiores
+{
+        background-color: #ff9d0b50;
+
+}
+
 .accordion ,.accordion-header, .accordion-body
 {
     padding: 10px;
+}
+
+.card,
+.card-body,
+.accordion,
+.accordion-item,
+.accordion-body {
+    overflow: visible !important;
 }
 
 .hr-mart
@@ -315,20 +363,30 @@ main
     border-bottom: 3px solid #5a0456;
 }
 
-/* ==========================================================================
-   VIDEO (cards)
-   ========================================================================== */
+.hr-maldicoes-maiores
+{
+    border-bottom: 3px solid #dfbf0d;
+}
+
+/* VIDEO (cards) */
 .demonstracao
 {
-    transition: 0.4s ease;
+    position: relative;
+    transition: 0.6s ease;
+    overflow: visible;
+    overflow-y: visible;
+    display: block;
 
-    border: solid 3px var(--borda);
+    border: solid 3px #4a0f66;
     border-radius: 10px;
 }
 
 .demonstracao:hover
 {
-    transform: scale(1.6);
-    border-color: var(--rosa);
+    z-index: 100;
+    
+    transform: scale(1.2);
+    transform-origin: center center;
+
     box-shadow: 0 8px 28px rgba(180, 85, 255, .35);
 }
